@@ -1,0 +1,26 @@
+* {
+    font-family:"Courier New";
+}
+
+h3 {
+    color: purple;
+    background-color: lightgreen;
+}
+h1 {
+    color:#b92b27;
+}
+a{
+    color: red;
+}
+#login{
+    background-color: deeppink;
+    color:aqua;
+}
+#signup{
+    background-color: red  ;
+    color: black;
+}
+.upvote{
+    background-color: green;
+    color: white;
+}

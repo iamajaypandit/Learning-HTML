@@ -33,7 +33,81 @@ h1{
     padding: 5px 10px;
     cursor: pointer;
 }
-a{
-    text-decoration: none;
-    color: deeppink;
+.user{
+    background-color: lightblue;
+    color: black;
+    border: 2px solid black;
+    padding: 10px;
+    width: 300px;
+}
+nav ul li a{
+    display: inline-block;
+    margin-right: 10px;
+    color: hotpink;
+}
+p+h3{
+    text-decoration: underline;
+}
+.upvote+button{
+    color: red;
+    font-weight: bold;
+    background-color: lightblue;
+}
+div > input{
+    background-color: lightgreen;
+    color: black;
+    border: 2px solid black;
+    padding: 10px;
+    width: 300px;
+}
+input[type="password"]{
+    background-color: lightgreen;
+    color: red;
+    border: 2px solid black;
+    padding: 10px;
+    width: 300px;
+}   
+input[type="text"]{
+    background-color: lightblue;
+    color: purple;
+    border: 2px solid black;
+    padding: 10px;
+    cursor: pointer;
+}
+button:hover{
+    background-color: lightblue;
+    color: black;
+}
+h3:hover{
+    text-decoration: overline;
+}
+button:active{
+    background-color: maroon;
+    color: black;
+}
+input[type="radio"]:checked + label{
+    background-color: lightgreen;
+    color: black;
+    border: 2px solid black;
+    padding: 10px;
+    width: 300px;
+}
+div:nth-of-type(2n){
+    background-color: darkblue;
+    color: black;
+    border: 2px solid black;
+    padding: 10px;
+    width: 300px;
+}   
+h1::first-letter{
+    color: blueviolet;
+    font-size: 200%;
+}
+p::first-line{
+    color: red;
+    font-size: 150%;
+}
+p::selection{
+    background-color: lime;
+    color: black;
 }

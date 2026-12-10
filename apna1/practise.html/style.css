@@ -1,0 +1,35 @@
+*{
+    text-align: center;
+}
+
+#css{
+    color: blueviolet;
+}
+h1, h3, h5 {
+    color: rgb(805, 85, 109);
+font-family: Georgia,serif;
+}
+.p-style{
+    color: red;
+    background-color: yellow;
+}
+div button{
+    background-color: purple;
+    color: azure;   
+}
+button:hover{
+    background-color: yellow;
+    color:blue;
+}
+p:nth-of-type(odd){
+    color: rgb(8, 85, 109);
+}
+h1::first-letter{
+    color: red;
+    font-size: 45px;
+}
+input[type="checkbox"]:checked+label{
+    width: 20px;
+    height: 20px;
+    color: red;
+}

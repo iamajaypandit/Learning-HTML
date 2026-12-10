@@ -1,5 +1,5 @@
 *{
-    margin: 10px;
+    margin: 15px;
     padding: 5px;
     box-sizing: border-box;
     font-family: 'Courier New';
@@ -100,7 +100,7 @@ div:nth-of-type(2n){
     width: 300px;
 }   
 h1::first-letter{
-    color: blueviolet;
+    color: blueviolet !important;
     font-size: 200%;
 }
 p::first-line{
@@ -110,4 +110,7 @@ p::first-line{
 p::selection{
     background-color: lime;
     color: black;
+}
+h3 {
+    background-color: rgb(60, 1, 1);
 }
